@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Input files (large Excel/PDF source data — not tracked in git)
+input/ged/
+input/grandfichier/
+input/sas/
+input/pdf/
+input/reports/
+input/bet_reports/
+
+# Node.js (UI)
+ui/node_modules/
+node_modules/
+ui/dist/
+ui/.vite/
+ui/package-lock.json
+/package-lock.json
+
+# PyInstaller
+build/
+dist/
+dist1/
+*.spec.bak
+*.manifest
+
+# Output files (generated artefacts — not tracked in git)
+output/
+!output/.gitkeep
+
+# Logs (runtime output — not tracked in git)
+logs/
+!logs/.gitkeep
+*.log
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Runtime database (persisted runs registry — machine-local)
+runs.json
+
+# Temp files created by the app at runtime
+/tmp/
+jansa_ui_*/
